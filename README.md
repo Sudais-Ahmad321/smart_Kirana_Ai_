@@ -1,4 +1,5 @@
 # SmartKirana AI — WhatsApp Business Edition
+<img width="1866" height="907" alt="image" src="https://github.com/user-attachments/assets/b223fee5-d8ef-4b91-bc7e-61c6316104ff" />
 
 A complete, modular, VS Code-ready full-stack shop management & WhatsApp Business communication platform.
 
